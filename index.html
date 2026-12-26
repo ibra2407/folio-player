@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' blob:; media-src blob:; manifest-src 'self'; worker-src 'self'; connect-src 'none'; frame-src 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#143c36"><title>Folio · Listening library</title>
+<link rel="icon" type="image/png" href="./icon.png">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="stylesheet" href="style.css">
+<header><strong>Folio</strong><small id="offline">Preparing offline player…</small></header>
+<main>
+<nav><select id="shelf" aria-label="Saved books"><option>My library</option></select><label class="import">＋ Import book<input id="file" type="file"></label></nav>
+<p id="message" role="status">Choose a .listen book from Files. Books stay on this device.</p>
+<article hidden>
+<small id="chapter"></small><h1></h1>
+<audio controls preload="metadata"></audio>
+<nav><button id="back">−15 s</button><button id="next">+15 s</button>
+<select id="speed" aria-label="Playback rate"><option value=".8">0.8×</option><option value="1" selected>1×</option><option value="1.2">1.2×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+<select id="jump" aria-label="Go to chapter"></select></nav>
+<section><nav><button id="prev" aria-label="Previous passage">←</button><small id="position"></small><button id="forward" aria-label="Next passage">→</button></nav><p id="text"></p></section>
+<figure hidden><figcaption></figcaption><button id="zoom"><img alt="Linked illustration"></button></figure>
+<button id="remove">Remove from device</button>
+</article></main>
+<dialog><button id="close">Close</button><img alt="Enlarged illustration"></dialog>
+<script src="player.js"></script></html>
